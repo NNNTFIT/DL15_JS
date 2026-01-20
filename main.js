@@ -1,5 +1,5 @@
-document.querySelectorAll(".box-tittle").forEach((q) => {
-  q.addEventListener("click", () => {
-    q.parentElement.classList.toggle("active");
+document.querySelectorAll(".box-tittle").forEach((n) => {
+  n.addEventListener("click", () => {
+    n.parentElement.classList.toggle("active");
   });
 });
